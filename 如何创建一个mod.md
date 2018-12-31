@@ -1,4 +1,4 @@
-继承cn.tursom.treediagram.modinterface.BaseMod并且重载handle方法。
+继承 cn.tursom.treediagram.modinterface.BaseMod 并且重载 handle 方法。
 token 是当前调用该模组的用户 token 对象。
 request 是调用页面的对象。
 response 是返回页面的对象。

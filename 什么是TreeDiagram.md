@@ -1,0 +1,2 @@
+TreeDiagram 是本人一个旧项目的重启之作。其主要目的是用来验证各种有用的运行时技术，次要目的是构建一个非常灵活的，可在线更新的 API 服务系统。
+TreeDiagram 的主要逻辑是由其一个个的 mod （模组）组成的。 TreeDiagram 提供了源码和jar包两种用来开发mod的接口。一个mod需要通过重载 cn.tursom.treediagram.modinterface.BaseMod 来创造出一个模组的类。该基类有一系列管理对象生命周期的接口，通过实现这些接口，我们就可以实现模组生命周期的各项功能了。
